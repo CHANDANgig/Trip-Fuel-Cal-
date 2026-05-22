@@ -1,0 +1,6 @@
+{
+  "name": "Trip Fuel Cal",
+  "description": "Calculate total fuel in liters and overall trip costs based on vehicle type, distance, mileage, and fuel price. Created by Chandan G bharathwaj",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
